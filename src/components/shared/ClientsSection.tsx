@@ -33,7 +33,7 @@ export function ClientsSection() {
                     alt=""
                     loading="lazy"
                     decoding="async"
-                    className="h-9 md:h-12 w-auto object-contain opacity-70 grayscale transition-all duration-300 hover:opacity-100 hover:grayscale-0"
+                    className="h-11 md:h-14 w-auto object-contain opacity-70 grayscale transition-all duration-300 hover:opacity-100 hover:grayscale-0"
                   />
                 </div>
               ))}
