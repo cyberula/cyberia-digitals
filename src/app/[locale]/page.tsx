@@ -1,0 +1,167 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import { isLocale, defaultLocale, type Locale } from "@/lib/i18n";
+import { buildMetadata, SITE_URL } from "@/lib/seo";
+import { getSite, CONTACT } from "@/content/site";
+import { services } from "@/content/services";
+import { SectionHeading } from "@/components/shared/SectionHeading";
+import { CtaSection } from "@/components/shared/CtaSection";
+import { HeroVideo } from "@/components/ui/HeroVideo";
+import { ClientsSection } from "@/components/shared/ClientsSection";
+import { JsonLd } from "@/components/JsonLd";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale: rawLocale } = await params;
+  const locale = isLocale(rawLocale) ? rawLocale : defaultLocale;
+  const t = getSite(locale);
+  return buildMetadata({
+    locale,
+    title: t.meta.title,
+    description: t.meta.description,
+    path: "",
+  });
+}
+
+export default async function HomePage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale: rawLocale } = await params;
+  const locale: Locale = isLocale(rawLocale) ? rawLocale : defaultLocale;
+  const t = getSite(locale);
+
+  const organizationJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "Cyberia Digitals",
+    url: SITE_URL,
+    logo: `${SITE_URL}/assets/234013230.png`,
+    image: `${SITE_URL}/assets/3252361240.png`,
+    description: t.meta.description,
+    email: CONTACT.email,
+    sameAs: [],
+    contactPoint: {
+      "@type": "ContactPoint",
+      telephone: `+${CONTACT.whatsapp}`,
+      contactType: "customer service",
+      availableLanguage: ["es", "en"],
+    },
+  };
+
+  const websiteJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Cyberia Digitals",
+    url: SITE_URL,
+    inLanguage: ["es", "en"],
+  };
+
+  return (
+    <>
+      <JsonLd data={organizationJsonLd} />
+      <JsonLd data={websiteJsonLd} />
+
+      {/* Hero */}
+      <section className="relative flex aspect-[4/3] w-full flex-col overflow-hidden md:aspect-auto md:min-h-[80vh]">
+        <HeroVideo />
+        <div className="flex-1" />
+      </section>
+
+      {/* Clients logo roll */}
+      <ClientsSection />
+
+      {/* Intro */}
+      <section className="w-full bg-black py-10 md:py-14">
+        <div className="container mx-auto max-w-3xl px-4">
+          <p className="font-sans text-base md:text-lg text-cyberia-offwhite/90 leading-relaxed text-center">
+            {t.home.intro}
+          </p>
+        </div>
+      </section>
+
+      {/* Services overview */}
+      <section className="w-full py-16 md:py-20 bg-gradient-to-b from-black to-cyberia-black">
+        <div className="container mx-auto max-w-6xl px-4">
+          <SectionHeading title={t.home.servicesTitle} />
+          <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {services.map((service) => {
+              const Icon = service.icon;
+              const content = service[locale];
+              return (
+                <Link
+                  key={service.slug}
+                  href={`/${locale}/services/${service.slug}`}
+                  className="group border border-cyberia-orange/20 bg-black/35 p-6 hover:border-cyberia-orange transition-colors"
+                >
+                  <Icon className="w-8 h-8 text-cyberia-orange mb-4" />
+                  <h3 className="font-neuropol text-lg text-cyberia-orange group-hover:text-white transition-colors">
+                    {content.name}
+                  </h3>
+                  <p className="mt-2 font-sans text-base text-cyberia-offwhite/80 leading-relaxed">
+                    {content.tagline}
+                  </p>
+                  <span className="mt-4 inline-flex items-center gap-1 font-roboto-mono text-xs text-cyberia-offwhite/90 group-hover:text-cyberia-orange">
+                    {t.home.servicesCta}
+                    <ArrowRight className="w-3 h-3" />
+                  </span>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* How we work */}
+      <section className="w-full py-14 md:py-20 bg-cyberia-black">
+        <div className="container mx-auto max-w-4xl px-4">
+          <SectionHeading title={t.home.howTitle} />
+          <div className="mt-6 space-y-4 md:mt-8">
+            {t.home.howParagraphs.map((paragraph) => (
+              <p
+                key={paragraph}
+                className="font-sans text-base md:text-lg text-cyberia-offwhite/90 leading-relaxed text-center"
+              >
+                {paragraph}
+              </p>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Who we work with */}
+      <section className="w-full py-14 md:py-20 bg-cyberia-black">
+        <div className="container mx-auto max-w-4xl px-4">
+          <SectionHeading title={t.home.whoTitle} />
+          <ul className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 md:mt-8">
+            {t.home.whoItems.map((item) => (
+              <li
+                key={item}
+                className="flex items-start gap-3 border border-cyberia-orange/20 bg-black/35 p-4 md:p-5"
+              >
+                <span className="text-cyberia-orange leading-none mt-0.5" aria-hidden="true">
+                  ›
+                </span>
+                <span className="font-sans text-base text-cyberia-offwhite/90 leading-relaxed">
+                  {item}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <CtaSection
+        locale={locale}
+        title={t.home.ctaTitle}
+        subtitle={t.home.ctaSubtitle}
+        buttonLabel={t.home.ctaButton}
+      />
+    </>
+  );
+}
