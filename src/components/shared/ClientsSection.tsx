@@ -19,7 +19,7 @@ export function ClientsSection() {
   return (
     <section
       aria-label="Nuestros clientes"
-      className="w-full overflow-hidden border-t border-cyberia-orange/20 bg-black/60 py-3 md:py-10"
+      className="w-full overflow-hidden border-t border-b border-cyberia-orange/20 bg-black/60 py-3 md:py-10"
     >
       <div className="marquee-mask">
         <div className="marquee-track">
