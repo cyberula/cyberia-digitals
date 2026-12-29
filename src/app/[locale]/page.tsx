@@ -79,7 +79,7 @@ export default async function HomePage({
       {/* Intro */}
       <section className="w-full bg-black py-10 md:py-14">
         <div className="container mx-auto max-w-3xl px-4">
-          <p className="font-sans text-lg md:text-2xl text-cyberia-offwhite/90 leading-relaxed text-center">
+          <p className="font-sans text-base md:text-lg text-cyberia-offwhite/90 leading-relaxed text-center">
             {t.home.intro}
           </p>
         </div>
@@ -125,7 +125,7 @@ export default async function HomePage({
             {t.home.howParagraphs.map((paragraph) => (
               <p
                 key={paragraph}
-                className="font-sans text-lg md:text-2xl text-cyberia-offwhite/90 leading-relaxed text-center"
+                className="font-sans text-base md:text-lg text-cyberia-offwhite/90 leading-relaxed text-center"
               >
                 {paragraph}
               </p>

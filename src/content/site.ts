@@ -217,7 +217,7 @@ export const site = {
       title: "Contacto",
       eyebrow: "Hablemos",
       intro:
-        "Contanos sobre tu proyecto y te respondemos con una propuesta concreta en menos de 24 horas.",
+        "Elegí el día y horario que mejor te queden en el calendario y agendá una consulta gratuita con nuestro equipo.",
       formTitle: "Envianos tu consulta",
       formName: "Nombre",
       formEmail: "Email",
@@ -369,7 +369,7 @@ export const site = {
       title: "Contact",
       eyebrow: "Let's talk",
       intro:
-        "Tell us about your project and we'll reply with a concrete proposal within 24 hours.",
+        "Pick the day and time that works best for you in the calendar and book a free consultation with our team.",
       formTitle: "Send us your inquiry",
       formName: "Name",
       formEmail: "Email",

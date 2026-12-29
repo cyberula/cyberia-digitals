@@ -72,18 +72,13 @@ export default async function ContactPage({
           aria-hidden="true"
         />
         <div className="relative z-10 container mx-auto max-w-4xl px-4">
-          <div>
-            <h2 className="font-neuropol text-xl text-cyberia-orange mb-6">
-              {t.home.ctaTitle}
-            </h2>
-            <div className="border border-cyberia-orange/20 bg-black/35 overflow-hidden">
-              <iframe
-                src="https://cal.com/cyberia?embed=true&theme=dark"
-                title="Cal.com — Cyberia Digitals"
-                className="w-full h-[500px] border-0"
-                loading="lazy"
-              />
-            </div>
+          <div className="border border-cyberia-orange/20 bg-black/35 overflow-hidden">
+            <iframe
+              src="https://cal.com/cyberia?embed=true&theme=dark"
+              title="Cal.com — Cyberia Digitals"
+              className="w-full h-[500px] border-0"
+              loading="lazy"
+            />
           </div>
         </div>
       </section>
