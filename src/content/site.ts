@@ -183,7 +183,7 @@ export const site = {
       ],
       ctaTitle: "Agendá una consulta gratuita",
       ctaSubtitle:
-        "¡Hablemos de estrategia! No hacemos llamadas de venta: te ofrecemos una consulta gratuita con nuestro equipo, que va a analizar tus necesidades y ayudarte a evaluar si somos el socio indicado.",
+        "Te ofrecemos una consulta gratuita con nuestro equipo, que va a analizar tus necesidades y ayudarte a evaluar si somos el socio indicado.",
       ctaButton: "Agendar consulta gratuita",
     },
     about: {
@@ -335,7 +335,7 @@ export const site = {
       ],
       ctaTitle: "Book a Free Consultation",
       ctaSubtitle:
-        "Let's talk strategy! We don't do sales calls — we offer a free consultation with our team, who will analyze your needs and help you assess whether we're the right partner.",
+        "We offer a free consultation with our team, who will analyze your needs and help you assess whether we're the right partner.",
       ctaButton: "Book a free consultation",
     },
     about: {

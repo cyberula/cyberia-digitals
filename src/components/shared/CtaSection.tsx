@@ -31,7 +31,7 @@ export function CtaSection({ title, subtitle }: CtaSectionProps) {
           <iframe
             src="https://cal.com/cyberia?embed=true&theme=dark"
             title="Cal.com — Cyberia Digitals"
-            className="w-full h-[640px] md:h-[700px] border-0"
+            className="w-full h-[500px] border-0"
             loading="lazy"
           />
         </div>
