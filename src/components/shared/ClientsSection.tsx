@@ -11,6 +11,8 @@ const clientLogos = [
   "/assets/3711881793.png",
   "/assets/eva.png",
   "/assets/erikalust.png",
+  "/assets/infobae.png",
+  "/assets/agitacion.png",
 ];
 
 export function ClientsSection() {
