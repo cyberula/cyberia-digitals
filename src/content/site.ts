@@ -86,7 +86,7 @@ export type SiteStrings = {
 export const site = {
   es: {
     meta: {
-      title: "Cyberia Digitals — Una (mejor) agencia de marketing para startups",
+      title: "Cyberia Digitals - Servicios Digitales y Productora Multimedia",
       description:
         "Marketing de crecimiento orgánico para startups ambiciosas. Construí una marca que se recuerda, contenido que gusta y una web que convierte.",
     },
@@ -107,7 +107,7 @@ export const site = {
       language: "Idioma",
     },
     home: {
-      heroEyebrow: "Una (mejor) agencia de marketing para startups",
+      heroEyebrow: "Servicios digitales y productora multimedia",
       heroTitleA: "Hacé crecer tu idea",
       heroTitleHighlight: "hasta una killer app",
       heroTitleB: "",
@@ -121,7 +121,7 @@ export const site = {
       servicesSubtitle:
         "Todo lo que tu startup necesita para crecer: marca, contenido, web y distribución, en un solo lugar.",
       servicesCta: "Ver servicio",
-      whyTitle: "Una (mejor) agencia de marketing para startups",
+      whyTitle: "Servicios digitales y productora multimedia",
       whySubtitle:
         "¿Buscás un socio de marketing orgánico tan comprometido con tu crecimiento como vos? Nuestro equipo viene de emprendimientos bootstrapped y startups respaldadas por VC, así que sabemos trabajar con recursos limitados, prioridades cambiantes y grandes expectativas.",
       whyFeatures: [
@@ -187,7 +187,7 @@ export const site = {
       ctaButton: "Agendar consulta gratuita",
     },
     about: {
-      seoTitle: "Nosotros | Cyberia Digitals — Una (mejor) agencia de marketing para startups",
+      seoTitle: "Nosotros | Cyberia Digitals - Servicios Digitales y Productora Multimedia",
       seoDescription:
         "Conocé a Cyberia Digitals, la agencia de marketing de crecimiento orgánico para startups ambiciosas. Nuestra misión, visión y valores.",
       title: "Sobre nosotros",
@@ -238,7 +238,7 @@ export const site = {
   },
   en: {
     meta: {
-      title: "Cyberia Digitals — A (Better) Marketing Agency for Startups",
+      title: "Cyberia Digitals - Digital Services & Multimedia Production",
       description:
         "Organic growth marketing for ambitious startups. Build a brand people remember, content people love, and a website that converts.",
     },
@@ -259,7 +259,7 @@ export const site = {
       language: "Language",
     },
     home: {
-      heroEyebrow: "A (Better) Marketing Agency for Startups",
+      heroEyebrow: "Digital services & multimedia production",
       heroTitleA: "Grow your idea into a",
       heroTitleHighlight: "killer app",
       heroTitleB: "",
@@ -273,7 +273,7 @@ export const site = {
       servicesSubtitle:
         "Everything your startup needs to grow — brand, content, web and distribution, all in one place.",
       servicesCta: "View service",
-      whyTitle: "A (Better) Marketing Agency for Startups",
+      whyTitle: "Digital services & multimedia production",
       whySubtitle:
         "Are you looking for an organic marketing partner that's as committed to your startup's growth as you are? Our team comes from fast-moving bootstrapped ventures and VC-backed startups, so we know how to work with limited resources, shifting priorities, and big expectations.",
       whyFeatures: [
@@ -339,7 +339,7 @@ export const site = {
       ctaButton: "Book a free consultation",
     },
     about: {
-      seoTitle: "About | Cyberia Digitals — A (Better) Marketing Agency for Startups",
+      seoTitle: "About | Cyberia Digitals - Digital Services & Multimedia Production",
       seoDescription:
         "Meet Cyberia Digitals, the organic growth marketing agency for ambitious startups. Our mission, vision and values.",
       title: "About us",
