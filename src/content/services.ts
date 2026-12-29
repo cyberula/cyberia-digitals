@@ -143,7 +143,7 @@ export const services: Service[] = [
     icon: Search,
     es: {
       name: "SEO & Growth Marketing",
-      tagline: "Crecimiento orgánico que compone",
+      tagline: "Crecimiento orgánico sostenido",
       seoTitle: "SEO y Growth Marketing para Startups | Cyberia Digitals",
       seoDescription:
         "Posicionamiento en buscadores, adquisición paga y optimización de conversión para startups. Atraé, convertí y crecé.",
@@ -202,7 +202,7 @@ export const services: Service[] = [
     },
     en: {
       name: "SEO & Growth Marketing",
-      tagline: "Organic growth that compounds",
+      tagline: "Sustainable organic growth",
       seoTitle: "SEO & Growth Marketing for Startups | Cyberia Digitals",
       seoDescription:
         "Search visibility, paid acquisition and conversion optimization for startups. Attract, convert and grow.",

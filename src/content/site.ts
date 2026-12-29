@@ -193,7 +193,7 @@ export const site = {
       title: "Sobre nosotros",
       eyebrow: "Quiénes somos",
       intro: [
-        "Cyberia Digitals es una agencia de marketing de crecimiento orgánico para startups ambiciosas. Unimos marca, contenido, web y crecimiento en un solo equipo para que construyas productos sólidos, audiencias leales y un negocio que compone.",
+        "Cyberia Digitals es una agencia de marketing de crecimiento orgánico para startups ambiciosas. Unimos marca, contenido, web y crecimiento en un solo equipo para que construyas productos sólidos, audiencias leales y un negocio que crece.",
         "Creemos que el marketing no tiene por qué ser frío ni distante. Trabajamos con método, transparencia y un trato humano directo, para que cada proyecto avance rápido y sin dolores de cabeza.",
       ],
       missionTitle: "Misión",
@@ -345,7 +345,7 @@ export const site = {
       title: "About us",
       eyebrow: "Who we are",
       intro: [
-        "Cyberia Digitals is an organic growth marketing agency for ambitious startups. We bring brand, content, web and growth together in one team so you build solid products, loyal audiences and a business that compounds.",
+        "Cyberia Digitals is an organic growth marketing agency for ambitious startups. We bring brand, content, web and growth together in one team so you build solid products, loyal audiences and a business that grows.",
         "We believe marketing doesn't have to be cold or distant. We work with method, transparency and a direct human touch, so every project moves fast and without headaches.",
       ],
       missionTitle: "Mission",
