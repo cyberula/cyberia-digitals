@@ -77,21 +77,21 @@ export default async function HomePage({
             {t.home.heroEyebrow}
           </span>
         </div>
-        <div className="relative z-10 flex flex-1 flex-col items-center justify-between gap-6 px-4 pb-6 pt-8 md:pb-10 md:pt-12">
-          <div className="flex w-full flex-1 translate-y-2 items-center justify-center sm:translate-y-0">
+        <div className="relative z-10 flex flex-1 flex-col items-center justify-between gap-6 px-4 pb-6 pt-8 md:justify-center md:gap-8 md:pb-10 md:pt-12">
+          <div className="flex w-full flex-1 translate-y-2 items-center justify-center sm:translate-y-0 md:flex-none">
             <ValuePropsCarousel items={t.home.valueProps} locale={locale} />
           </div>
-          <div className="flex flex-row flex-wrap justify-center gap-3 sm:gap-4">
+          <div className="flex flex-row flex-nowrap justify-center gap-1 sm:gap-4">
             <Link
               href={`/${locale}/services`}
-              className="bg-black/55 backdrop-blur-sm text-cyberia-orange px-6 py-3 font-neuropol text-sm md:text-base inline-flex items-center gap-2 border border-cyberia-orange/20 hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black transition-colors"
+              className="bg-black/55 backdrop-blur-sm text-cyberia-orange px-2.5 sm:px-6 py-2.5 sm:py-3 font-neuropol text-[11px] sm:text-sm md:text-base inline-flex items-center gap-1 sm:gap-2 whitespace-nowrap border border-cyberia-orange/20 hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black transition-colors"
             >
               {t.home.heroCtaPrimary}
-              <ArrowRight className="w-4 h-4" />
+              <ArrowRight className="w-4 h-4 shrink-0" />
             </Link>
             <Link
               href={`/${locale}/contact`}
-              className="bg-black/55 backdrop-blur-sm text-cyberia-orange px-6 py-3 font-neuropol text-sm md:text-base inline-flex items-center gap-2 border border-cyberia-orange/20 hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black transition-colors"
+              className="bg-black/55 backdrop-blur-sm text-cyberia-orange px-2.5 sm:px-6 py-2.5 sm:py-3 font-neuropol text-[11px] sm:text-sm md:text-base inline-flex items-center gap-1 sm:gap-2 whitespace-nowrap border border-cyberia-orange/20 hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black transition-colors"
             >
               {t.home.heroCtaSecondary}
             </Link>
@@ -103,7 +103,7 @@ export default async function HomePage({
       <ClientsSection />
 
       {/* Intro */}
-      <section className="relative w-full overflow-hidden bg-black py-10 md:py-16">
+      <section className="relative w-full overflow-hidden bg-black py-6 md:py-16">
         <div
           className="pointer-events-none absolute inset-0 flex items-center justify-center"
           aria-hidden="true"
@@ -139,7 +139,7 @@ export default async function HomePage({
       </section>
 
       {/* Services overview */}
-      <section className="w-full py-16 md:py-20 bg-gradient-to-b from-black to-cyberia-black">
+      <section className="w-full py-10 md:py-20 bg-gradient-to-b from-black to-cyberia-black">
         <div className="container mx-auto max-w-6xl px-4">
           <SectionHeading title={t.home.servicesTitle} />
           <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -171,7 +171,7 @@ export default async function HomePage({
       </section>
 
       {/* How we work & who we work with */}
-      <section className="w-full py-14 md:py-20 bg-cyberia-black">
+      <section className="w-full py-8 md:py-20 bg-cyberia-black">
         <div className="container mx-auto max-w-6xl px-4">
           <div className="grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-12">
             <div>

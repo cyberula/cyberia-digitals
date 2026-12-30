@@ -61,7 +61,7 @@ export default async function ContactPage({
         glow
       />
 
-      <section className="relative w-full py-14 md:py-20 bg-cyberia-black overflow-hidden">
+      <section className="relative w-full py-8 md:py-20 bg-cyberia-black overflow-hidden">
         <div
           className="absolute inset-0 opacity-15"
           style={{

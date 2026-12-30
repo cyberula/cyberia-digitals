@@ -148,7 +148,7 @@ export default async function ServiceDetailPage({
       </nav>
 
       {/* Features */}
-      <section className="w-full py-14 md:py-20 bg-cyberia-black">
+      <section className="w-full py-8 md:py-20 bg-cyberia-black">
         <div className="container mx-auto max-w-5xl px-4">
           <div className="flex items-center gap-3 mb-8">
             <Icon className="w-8 h-8 text-cyberia-orange" />
@@ -180,7 +180,7 @@ export default async function ServiceDetailPage({
       </section>
 
       {/* FAQ */}
-      <section className="w-full py-14 md:py-20 bg-black">
+      <section className="w-full py-8 md:py-20 bg-black">
         <div className="container mx-auto max-w-3xl px-4">
           <h2 className="font-neuropol text-2xl md:text-3xl text-cyberia-orange text-center mb-10">
             FAQ

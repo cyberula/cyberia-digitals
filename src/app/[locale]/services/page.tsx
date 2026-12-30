@@ -56,7 +56,7 @@ export default async function ServicesPage({
         intro={t.home.servicesSubtitle}
       />
 
-      <section className="w-full py-14 md:py-20 bg-cyberia-black">
+      <section className="w-full py-8 md:py-20 bg-cyberia-black">
         <div className="container mx-auto max-w-5xl px-4">
           <div className="grid grid-cols-1 gap-5">
             {services.map((service) => {

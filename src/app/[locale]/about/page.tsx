@@ -51,7 +51,7 @@ export default async function AboutPage({
 
       <PageHeader eyebrow={t.about.eyebrow} title={t.about.title} />
 
-      <section className="w-full py-14 md:py-20 bg-cyberia-black">
+      <section className="w-full py-8 md:py-20 bg-cyberia-black">
         <div className="container mx-auto max-w-3xl px-4">
           <div className="space-y-4">
             {t.about.intro.map((paragraph, i) => (
@@ -67,7 +67,7 @@ export default async function AboutPage({
       </section>
 
       {/* Mission / Vision */}
-      <section className="w-full py-14 md:py-20 bg-gradient-to-b from-cyberia-black to-black">
+      <section className="w-full py-8 md:py-20 bg-gradient-to-b from-cyberia-black to-black">
         <div className="container mx-auto max-w-5xl px-4 grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="card-glow border border-cyberia-orange/20 bg-black/35 p-8">
             <h2 className="font-neuropol text-2xl text-cyberia-orange mb-4">

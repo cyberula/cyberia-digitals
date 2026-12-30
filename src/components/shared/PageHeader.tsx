@@ -15,7 +15,7 @@ export function PageHeader({ eyebrow, title, intro, glow = false }: PageHeaderPr
           : undefined
       }
     >
-      <div className="container mx-auto max-w-4xl px-4 py-14 md:py-20 text-center">
+      <div className="container mx-auto max-w-4xl px-4 py-10 md:py-20 text-center">
         <span className="font-magnetik text-xs uppercase tracking-widest text-cyberia-offwhite/80">
           {eyebrow}
         </span>

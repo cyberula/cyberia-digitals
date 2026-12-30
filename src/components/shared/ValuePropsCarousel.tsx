@@ -25,7 +25,7 @@ export function ValuePropsCarousel({ items, locale }: ValuePropsCarouselProps) {
 
   return (
     <div className="relative w-full max-w-6xl">
-      <div className="card-glow relative border border-cyberia-orange/20 bg-black/55 backdrop-blur-sm px-5 pb-7 pt-2 md:px-12 md:pb-12 md:pt-3">
+      <div className="card-glow relative border border-cyberia-orange/20 bg-black/55 backdrop-blur-sm px-5 pb-7 pt-2 md:px-12 md:pb-12 md:pt-12">
         <span
           className="absolute left-0 top-0 h-6 w-6 border-l-2 border-t-2 border-cyberia-orange"
           aria-hidden="true"

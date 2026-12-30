@@ -32,7 +32,7 @@ export function Header({ locale, nav, services, eyebrow }: HeaderProps) {
         <div className="flex items-center justify-between h-16 md:h-20">
           <div className="flex flex-col items-start gap-0.5">
             <Logo locale={locale} imgClassName="w-40 sm:w-[17rem]" />
-            <span className="hidden sm:block font-magnetik text-[10px] uppercase tracking-widest text-cyberia-orange leading-tight">
+            <span className="hidden sm:block font-magnetik text-[10px] uppercase tracking-widest text-cyberia-orange leading-tight whitespace-nowrap">
               {eyebrow}
             </span>
           </div>

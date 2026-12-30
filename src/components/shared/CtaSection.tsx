@@ -9,7 +9,7 @@ type CtaSectionProps = {
 
 export function CtaSection({ title, subtitle }: CtaSectionProps) {
   return (
-    <section className="relative w-full py-16 md:py-20 bg-cyberia-black overflow-hidden">
+    <section className="relative w-full py-10 md:py-20 bg-cyberia-black overflow-hidden">
       <div
         className="absolute inset-0 opacity-15"
         style={{
