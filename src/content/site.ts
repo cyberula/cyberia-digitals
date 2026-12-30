@@ -148,11 +148,11 @@ export const site = {
       ],
       valueProps: [
         {
-          title: "Un solo servicio, una sola solución",
+          title: "Todos tus servicios digitales, un equipo",
           description:
             "Decile basta al teléfono descompuesto entre freelancers, productoras, diseñadores, desarrolladores y publicistas. Nuestro equipo colabora en conjunto en todos los aspectos de tu proyecto para darte una solución final.",
           image: "/assets/2324792894.png",
-          imageAlt: "Un solo servicio, una sola solución",
+          imageAlt: "Todos tus servicios digitales, un equipo",
         },
         {
           title: "Soporte, por cualquier cosa, cualquier día",
@@ -302,11 +302,11 @@ export const site = {
       ],
       valueProps: [
         {
-          title: "One service, one solution",
+          title: "All your digital services, one team",
           description:
             "Stop the broken telephone between freelancers, producers, designers, developers and advertisers. Our team collaborates on every aspect of your project to deliver one final solution.",
           image: "/assets/2324792894.png",
-          imageAlt: "One service, one solution",
+          imageAlt: "All your digital services, one team",
         },
         {
           title: "Support, for anything, any day",

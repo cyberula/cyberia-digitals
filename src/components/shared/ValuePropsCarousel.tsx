@@ -98,22 +98,22 @@ export function ValuePropsCarousel({ items, locale }: ValuePropsCarouselProps) {
           ))}
         </div>
 
-        <div className="mt-4 flex items-center justify-center gap-2 md:justify-start">
+        <div className="pointer-events-none absolute inset-x-2 top-1/2 z-20 flex -translate-y-1/2 items-center justify-between md:pointer-events-auto md:static md:mt-4 md:translate-y-0 md:justify-start md:gap-2">
           <button
             type="button"
             onClick={prev}
             aria-label={prevLabel}
-            className="inline-flex h-9 w-9 items-center justify-center border border-cyberia-orange/20 text-cyberia-orange transition-colors hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black"
+            className="pointer-events-auto inline-flex h-9 w-9 items-center justify-center bg-transparent text-cyberia-orange transition-colors md:border md:border-cyberia-orange/20 md:hover:border-cyberia-orange md:hover:bg-cyberia-orange md:hover:text-black"
           >
-            <ChevronLeft className="h-5 w-5" />
+            <ChevronLeft className="h-7 w-7 md:h-5 md:w-5" />
           </button>
           <button
             type="button"
             onClick={next}
             aria-label={nextLabel}
-            className="inline-flex h-9 w-9 items-center justify-center border border-cyberia-orange/20 text-cyberia-orange transition-colors hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black"
+            className="pointer-events-auto inline-flex h-9 w-9 items-center justify-center bg-transparent text-cyberia-orange transition-colors md:border md:border-cyberia-orange/20 md:hover:border-cyberia-orange md:hover:bg-cyberia-orange md:hover:text-black"
           >
-            <ChevronRight className="h-5 w-5" />
+            <ChevronRight className="h-7 w-7 md:h-5 md:w-5" />
           </button>
         </div>
       </div>
