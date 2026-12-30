@@ -128,7 +128,7 @@ export default async function HomePage({
               className="absolute bottom-0 right-0 h-6 w-6 border-b-2 border-r-2 border-cyberia-orange"
               aria-hidden="true"
             />
-            <p className="font-sans text-base md:text-lg text-cyberia-offwhite/90 leading-relaxed text-center">
+            <p className="font-sans text-base md:text-lg text-cyberia-offwhite/90 leading-relaxed text-justify">
               {t.home.intro}
             </p>
             <div className="mt-5 flex justify-end pr-4 sm:pr-8">
