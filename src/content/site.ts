@@ -88,7 +88,7 @@ export const site = {
     meta: {
       title: "Cyberia Digitals - Servicios Digitales y Productora Multimedia",
       description:
-        "Marketing de crecimiento orgánico para startups ambiciosas. Construí una marca que se recuerda, contenido que gusta y una web que convierte.",
+        "Servicios digitales para proyectos ambiciosos. Construí una marca que se recuerda, contenido que gusta y una web que convierte.",
     },
     nav: {
       home: "Inicio",
@@ -99,7 +99,7 @@ export const site = {
       allServices: "Todos los servicios",
     },
     footer: {
-      tagline: "Marketing de crecimiento orgánico para startups ambiciosas.",
+      tagline: "Servicios digitales para proyectos ambiciosos.",
       servicesTitle: "Servicios",
       companyTitle: "Empresa",
       legalTitle: "Legal",
@@ -116,7 +116,7 @@ export const site = {
       heroCtaPrimary: "Ver servicios",
       heroCtaSecondary: "Agendá una consulta",
       intro:
-        "Diseñamos, desarrollamos y comunicamos para marcas, proyectos y personas que todavía crean en el potencial humano. Somos un equipo chico, sin intermediarios ni vueltas. Todo lo que hacemos está pensado para durar, escalar y ser fácil de mantener.",
+        "Somos una agencia digital y powerhouse de desarrollo. Trabajamos con empresas, marcas, organizaciones y personas que todavía crean en el potencial humano. Nuestro equipo es chico, sin intermediarios ni vueltas. Todo lo que hacemos está pensado para durar, escalar y ser fácil de mantener.",
       servicesTitle: "Nuestros servicios",
       servicesSubtitle:
         "Todo lo que tu startup necesita para crecer: marca, contenido, web y distribución, en un solo lugar.",
@@ -148,13 +148,6 @@ export const site = {
       ],
       valueProps: [
         {
-          title: "Soporte, por cualquier cosa, cualquier día",
-          description:
-            "Olvidate de idas y vueltas con mil e-mails o chatbots AI por cada pequeño bache con cada uno de tus servicios digitales y técnicos. A cada uno de nuestros clientes se le asigna un único asesor, de carne y hueso, on-call.",
-          image: "/assets/4088045676.png",
-          imageAlt: "Soporte técnico on-call",
-        },
-        {
           title: "Un solo servicio, una sola solución",
           description:
             "Decile basta al teléfono descompuesto entre freelancers, productoras, diseñadores, desarrolladores y publicistas. Nuestro equipo colabora en conjunto en todos los aspectos de tu proyecto para darte una solución final.",
@@ -162,9 +155,16 @@ export const site = {
           imageAlt: "Un solo servicio, una sola solución",
         },
         {
+          title: "Soporte, por cualquier cosa, cualquier día",
+          description:
+            "Olvidate de idas y vueltas con mil e-mails o chatbots AI por cada pequeño bache con cada uno de tus servicios digitales y técnicos. A cada uno de nuestros clientes se le asigna un único asesor, de carne y hueso, on-call.",
+          image: "/assets/4088045676.png",
+          imageAlt: "Soporte técnico on-call",
+        },
+        {
           title: "10 años de experiencia: relajate y gozá",
           description:
-            "Trabajamos con métodos testeados y medibles para optimizar los procesos técnicos y operativos. Automatizando lo automatizable y humanizando lo humano, los resultados reales llegan en tiempo récord.",
+            "Trabajamos con métodos testeados y medibles para optimizar los procesos de creación y difusión. Automatizando lo automatizable y humanizando lo humano, los resultados reales llegan en tiempo récord.",
           image: "/assets/215325880.png",
           imageAlt: "Resultados que llegan en tiempo récord",
         },
@@ -242,7 +242,7 @@ export const site = {
     meta: {
       title: "Cyberia Digitals - Digital Services & Multimedia Production",
       description:
-        "Organic growth marketing for ambitious startups. Build a brand people remember, content people love, and a website that converts.",
+        "Digital services for ambitious projects. Build a brand people remember, content people love, and a website that converts.",
     },
     nav: {
       home: "Home",
@@ -253,7 +253,7 @@ export const site = {
       allServices: "All services",
     },
     footer: {
-      tagline: "Organic growth marketing for ambitious startups.",
+      tagline: "Digital services for ambitious projects.",
       servicesTitle: "Services",
       companyTitle: "Company",
       legalTitle: "Legal",
@@ -270,7 +270,7 @@ export const site = {
       heroCtaPrimary: "See services",
       heroCtaSecondary: "Let's talk",
       intro:
-        "We design, develop and communicate for brands, projects and people who still believe in human potential. We're a small team, with no middlemen and no runarounds. Everything we make is built to last, scale and be easy to maintain.",
+        "We are a digital agency and development powerhouse. We work with companies, brands, organizations and people who still believe in human potential. Our team is small, with no middlemen and no runarounds. Everything we do is built to last, scale and be easy to maintain.",
       servicesTitle: "Our Services",
       servicesSubtitle:
         "Everything your startup needs to grow — brand, content, web and distribution, all in one place.",
@@ -302,13 +302,6 @@ export const site = {
       ],
       valueProps: [
         {
-          title: "Support, for anything, any day",
-          description:
-            "Forget back-and-forth with a thousand emails or AI chatbots for every little bump across your digital and technical services. Each client gets a single, human, on-call advisor.",
-          image: "/assets/4088045676.png",
-          imageAlt: "On-call technical support",
-        },
-        {
           title: "One service, one solution",
           description:
             "Stop the broken telephone between freelancers, producers, designers, developers and advertisers. Our team collaborates on every aspect of your project to deliver one final solution.",
@@ -316,9 +309,16 @@ export const site = {
           imageAlt: "One service, one solution",
         },
         {
+          title: "Support, for anything, any day",
+          description:
+            "Forget back-and-forth with a thousand emails or AI chatbots for every little bump across your digital and technical services. Each client gets a single, human, on-call advisor.",
+          image: "/assets/4088045676.png",
+          imageAlt: "On-call technical support",
+        },
+        {
           title: "10 years of experience: relax and enjoy",
           description:
-            "We work with tested, measurable methods to optimize technical and operational processes. By automating what can be automated and humanizing what should be human, real results arrive in record time.",
+            "We work with tested, measurable methods to optimize the creation and distribution processes. By automating what can be automated and humanizing what should be human, real results arrive in record time.",
           image: "/assets/215325880.png",
           imageAlt: "Results that arrive in record time",
         },

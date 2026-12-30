@@ -84,14 +84,14 @@ export default async function HomePage({
           <div className="flex flex-row flex-nowrap justify-center gap-1 sm:gap-4">
             <Link
               href={`/${locale}/services`}
-              className="bg-black/55 backdrop-blur-sm text-cyberia-orange px-2.5 sm:px-6 py-2.5 sm:py-3 font-neuropol text-[11px] sm:text-sm md:text-base inline-flex items-center gap-1 sm:gap-2 whitespace-nowrap border border-cyberia-orange/20 hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black transition-colors"
+              className="bg-black/55 backdrop-blur-lg text-cyberia-orange px-2.5 sm:px-6 py-3 font-neuropol text-xs sm:text-sm md:text-base inline-flex items-center gap-1 sm:gap-2 whitespace-nowrap border border-cyberia-orange/20 hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black transition-colors"
             >
               {t.home.heroCtaPrimary}
               <ArrowRight className="w-4 h-4 shrink-0" />
             </Link>
             <Link
               href={`/${locale}/contact`}
-              className="bg-black/55 backdrop-blur-sm text-cyberia-orange px-2.5 sm:px-6 py-2.5 sm:py-3 font-neuropol text-[11px] sm:text-sm md:text-base inline-flex items-center gap-1 sm:gap-2 whitespace-nowrap border border-cyberia-orange/20 hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black transition-colors"
+              className="bg-black/55 backdrop-blur-lg text-cyberia-orange px-2.5 sm:px-6 py-3 font-neuropol text-xs sm:text-sm md:text-base inline-flex items-center gap-1 sm:gap-2 whitespace-nowrap border border-cyberia-orange/20 hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black transition-colors"
             >
               {t.home.heroCtaSecondary}
             </Link>
