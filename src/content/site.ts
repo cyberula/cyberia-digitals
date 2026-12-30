@@ -162,7 +162,7 @@ export const site = {
           imageAlt: "Soporte técnico on-call",
         },
         {
-          title: "10 años de experiencia: relajate y gozá",
+          title: "10 años de experiencia",
           description:
             "Trabajamos con métodos testeados y medibles para optimizar los procesos de creación y difusión. Automatizando lo automatizable y humanizando lo humano, los resultados reales llegan en tiempo récord.",
           image: "/assets/215325880.png",
@@ -316,7 +316,7 @@ export const site = {
           imageAlt: "On-call technical support",
         },
         {
-          title: "10 years of experience: relax and enjoy",
+          title: "10 years of experience",
           description:
             "We work with tested, measurable methods to optimize the creation and distribution processes. By automating what can be automated and humanizing what should be human, real results arrive in record time.",
           image: "/assets/215325880.png",

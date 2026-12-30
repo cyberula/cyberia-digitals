@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import type { Locale } from "@/lib/i18n";
 import type { ValueProp } from "@/content/site";
 
@@ -12,6 +13,7 @@ type ValuePropsCarouselProps = {
 
 export function ValuePropsCarousel({ items, locale }: ValuePropsCarouselProps) {
   const [active, setActive] = useState(0);
+  const touchStart = useRef<{ x: number; y: number } | null>(null);
 
   useEffect(() => {
     if (items.length <= 1) return;
@@ -23,9 +25,31 @@ export function ValuePropsCarousel({ items, locale }: ValuePropsCarouselProps) {
 
   if (items.length === 0) return null;
 
+  const prev = () => setActive((i) => (i - 1 + items.length) % items.length);
+  const next = () => setActive((i) => (i + 1) % items.length);
+  const prevLabel = locale === "es" ? "Anterior" : "Previous";
+  const nextLabel = locale === "es" ? "Siguiente" : "Next";
+
   return (
     <div className="relative w-full max-w-6xl">
-      <div className="card-glow relative border border-cyberia-orange/20 bg-black/55 backdrop-blur-lg px-5 pb-7 pt-2 md:px-12 md:pb-12 md:pt-12">
+      <div
+        className="card-glow relative touch-pan-y border border-cyberia-orange/20 bg-black/55 backdrop-blur-lg px-5 pb-7 pt-2 md:px-12 md:pb-12 md:pt-12"
+        onTouchStart={(e) => {
+          const touch = e.touches[0];
+          touchStart.current = { x: touch.clientX, y: touch.clientY };
+        }}
+        onTouchEnd={(e) => {
+          const start = touchStart.current;
+          if (!start) return;
+          touchStart.current = null;
+          const touch = e.changedTouches[0];
+          const dx = touch.clientX - start.x;
+          const dy = touch.clientY - start.y;
+          if (Math.abs(dx) < 50 || Math.abs(dx) < Math.abs(dy)) return;
+          if (dx < 0) next();
+          else prev();
+        }}
+      >
         <span
           className="absolute left-0 top-0 h-6 w-6 border-l-2 border-t-2 border-cyberia-orange"
           aria-hidden="true"
@@ -74,21 +98,23 @@ export function ValuePropsCarousel({ items, locale }: ValuePropsCarouselProps) {
           ))}
         </div>
 
-        <div className="mt-4 flex items-center justify-center gap-2">
-          {items.map((item, i) => (
-            <button
-              key={item.title}
-              type="button"
-              onClick={() => setActive(i)}
-              aria-label={
-                locale === "es" ? `Ir al slide ${i + 1}` : `Go to slide ${i + 1}`
-              }
-              aria-current={i === active}
-              className={`h-2 w-2 rounded-full transition-colors ${
-                i === active ? "bg-cyberia-orange" : "bg-cyberia-offwhite/30 hover:bg-cyberia-offwhite/60"
-              }`}
-            />
-          ))}
+        <div className="mt-4 flex items-center justify-center gap-2 md:justify-start">
+          <button
+            type="button"
+            onClick={prev}
+            aria-label={prevLabel}
+            className="inline-flex h-9 w-9 items-center justify-center border border-cyberia-orange/20 text-cyberia-orange transition-colors hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black"
+          >
+            <ChevronLeft className="h-5 w-5" />
+          </button>
+          <button
+            type="button"
+            onClick={next}
+            aria-label={nextLabel}
+            className="inline-flex h-9 w-9 items-center justify-center border border-cyberia-orange/20 text-cyberia-orange transition-colors hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black"
+          >
+            <ChevronRight className="h-5 w-5" />
+          </button>
         </div>
       </div>
     </div>
