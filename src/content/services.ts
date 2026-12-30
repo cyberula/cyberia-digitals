@@ -27,7 +27,8 @@ export const services: Service[] = [
     icon: Code2,
     es: {
       name: "Desarrollo Web",
-      tagline: "Tu web o tienda online, lista en pocos días",
+      tagline:
+        "Sitios web bellos, de alta conversión, entrega rápida, diseño responsivo y optimizado. Cada proyecto es único: no usamos plantillas ni tomamos atajos.",
       seoTitle: "Desarrollo Web | Cyberia Digitals",
       seoDescription:
         "Registro de dominio, hosting propio, diseño y desarrollo de páginas web y tiendas online, soporte, SEO programático, analítica y soporte técnico 365 días.",
@@ -83,7 +84,8 @@ export const services: Service[] = [
     },
     en: {
       name: "Web Development",
-      tagline: "Your website or online store, ready in days",
+      tagline:
+        "Beautiful, high-conversion websites, fast delivery, responsive and optimized design. Every project is unique: we don't use templates or take shortcuts.",
       seoTitle: "Web Development | Cyberia Digitals",
       seoDescription:
         "Domain registration, own hosting, website and online store design & development, support, programmatic SEO, analytics and 365-day technical support.",
@@ -143,7 +145,8 @@ export const services: Service[] = [
     icon: Search,
     es: {
       name: "SEO & Growth Marketing",
-      tagline: "Crecimiento orgánico sostenido",
+      tagline:
+        "Estrategias de posicionamiento claras, medibles y sostenibles. Combinamos SEO técnico, contenido y analítica para que te encuentren las personas correctas.",
       seoTitle: "SEO y Growth Marketing para Startups | Cyberia Digitals",
       seoDescription:
         "Posicionamiento en buscadores, adquisición paga y optimización de conversión para startups. Atraé, convertí y crecé.",
@@ -202,7 +205,8 @@ export const services: Service[] = [
     },
     en: {
       name: "SEO & Growth Marketing",
-      tagline: "Sustainable organic growth",
+      tagline:
+        "Clear, measurable and sustainable search strategies. We combine technical SEO, content and analytics so the right people find you.",
       seoTitle: "SEO & Growth Marketing for Startups | Cyberia Digitals",
       seoDescription:
         "Search visibility, paid acquisition and conversion optimization for startups. Attract, convert and grow.",
@@ -265,7 +269,8 @@ export const services: Service[] = [
     icon: Palette,
     es: {
       name: "Branding para Startups",
-      tagline: "Marcas para startups que generan confianza",
+      tagline:
+        "Identidades visuales y verbales sólidas, flexibles y preparadas para crecer. Un branding mínimo viable lanzado lo antes posible que pueda escalar con tu proyecto.",
       seoTitle: "Branding para Startups | Cyberia Digitals",
       seoDescription:
         "Identidad de marca, UI/UX y diseño de sistemas para startups. Diseñamos confianza y diferenciación.",
@@ -324,7 +329,8 @@ export const services: Service[] = [
     },
     en: {
       name: "Branding for Startups",
-      tagline: "Branding for startups that builds trust",
+      tagline:
+        "Solid, flexible visual and verbal identities ready to grow. A minimum viable brand launched as soon as possible that can scale with your project.",
       seoTitle: "Branding for Startups | Cyberia Digitals",
       seoDescription:
         "Brand identity, UI/UX and design systems for startups. We design trust and differentiation.",
@@ -387,7 +393,8 @@ export const services: Service[] = [
     icon: PenTool,
     es: {
       name: "Content Marketing & Copy",
-      tagline: "Contenido que atrae, educa y convierte",
+      tagline:
+        "Contenido claro, útil y persuasivo que posiciona, educa y convierte. Escribimos para explicar lo complejo de forma simple y hacer crecer tu marca.",
       seoTitle: "Content Marketing para Startups | Cyberia Digitals",
       seoDescription:
         "Whitepapers, blogs, landing pages y copywriting para startups. Contenido que genera confianza y conversión.",
@@ -446,7 +453,8 @@ export const services: Service[] = [
     },
     en: {
       name: "Content Marketing & Copywriting",
-      tagline: "Content that attracts, educates and converts",
+      tagline:
+        "Clear, useful, persuasive content that ranks, educates and converts. We write to explain the complex simply and grow your brand.",
       seoTitle: "Content Marketing & Copywriting for Startups | Cyberia Digitals",
       seoDescription:
         "Whitepapers, blogs, landing pages and copywriting for startups. Content that builds trust and drives conversion.",
@@ -509,7 +517,8 @@ export const services: Service[] = [
     icon: Users,
     es: {
       name: "Comunidad & Redes",
-      tagline: "Comunidades que crecen solas",
+      tagline:
+        "Comunidades activas, cercanas y con identidad propia. Estrategia, contenido y conversación para que tu audiencia crezca, participe y defienda tu marca.",
       seoTitle: "Comunidad y Redes para Startups | Cyberia Digitals",
       seoDescription:
         "Gestión de comunidades y redes sociales para startups. Construimos y moderamos comunidades activas y leales.",
@@ -568,7 +577,8 @@ export const services: Service[] = [
     },
     en: {
       name: "Community & Social",
-      tagline: "Communities that grow on their own",
+      tagline:
+        "Active, close-knit communities with their own identity. Strategy, content and conversation so your audience grows, engages and champions your brand.",
       seoTitle: "Community & Social for Startups | Cyberia Digitals",
       seoDescription:
         "Community and social media management for startups. We build and moderate active, loyal communities.",
@@ -631,7 +641,8 @@ export const services: Service[] = [
     icon: Megaphone,
     es: {
       name: "Publicidad",
-      tagline: "Campañas pagas que convierten",
+      tagline:
+        "Campañas pagas efectivas, creativas y medibles. Planificamos, lanzamos y optimizamos en Google, Meta, TikTok y LinkedIn para que cada peso invertido rinda.",
       seoTitle: "Publicidad para Startups | Cyberia Digitals",
       seoDescription:
         "Campañas de publicidad paga en Google, Meta, TikTok y más para startups. Ads que atraen, convierten y escalan.",
@@ -690,7 +701,8 @@ export const services: Service[] = [
     },
     en: {
       name: "Paid Advertising",
-      tagline: "Paid campaigns that convert",
+      tagline:
+        "Effective, creative, measurable paid campaigns. We plan, launch and optimize on Google, Meta, TikTok and LinkedIn so every dollar invested performs.",
       seoTitle: "Paid Advertising for Startups | Cyberia Digitals",
       seoDescription:
         "Paid advertising campaigns on Google, Meta, TikTok and more for startups. Ads that attract, convert and scale.",
@@ -753,7 +765,8 @@ export const services: Service[] = [
     icon: MonitorSmartphone,
     es: {
       name: "Ofimática y Domótica",
-      tagline: "Soporte IT y oficinas inteligentes",
+      tagline:
+        "Soporte IT integral y espacios inteligentes, simples y confiables. Cubrimos hardware, software, Google Workspace, bases de datos y domótica para que tu oficina funcione sin fricción.",
       seoTitle: "Ofimática y Domótica | Cyberia Digitals",
       seoDescription:
         "Soporte IT de hardware y software, Google Workspace, bases de datos, capacitación, archivos en la nube y domótica para tu negocio u oficina.",
@@ -811,7 +824,8 @@ export const services: Service[] = [
     },
     en: {
       name: "Office IT & Home Automation",
-      tagline: "IT support and smart offices",
+      tagline:
+        "Complete IT support and smart spaces that are simple and reliable. We cover hardware, software, Google Workspace, databases and home automation so your office runs without friction.",
       seoTitle: "Office IT & Home Automation | Cyberia Digitals",
       seoDescription:
         "IT support for hardware and software, Google Workspace, databases, training, cloud files and home automation for your business or office.",
@@ -872,7 +886,8 @@ export const services: Service[] = [
     icon: Puzzle,
     es: {
       name: "Desarrollo a la carte",
-      tagline: "Sistemas y apps a medida",
+      tagline:
+        "Sistemas a medida que agilizan y ordenan tus procesos. Desde chatbots con IA y ticketeras online hasta gestión de stock, turnos, restaurantes y payroll.",
       seoTitle: "Desarrollo a la carte | Cyberia Digitals",
       seoDescription:
         "Chatbots AI, ticketera online, sistemas para restaurantes, gestión de stock, turnos y más. Desarrollo a medida para agilizar y optimizar tus procesos.",
@@ -934,7 +949,8 @@ export const services: Service[] = [
     },
     en: {
       name: "Custom Development (à la carte)",
-      tagline: "Systems and apps made to measure",
+      tagline:
+        "Custom systems that streamline and organize your processes. From AI chatbots and online ticketing to stock, appointments, restaurant and payroll management.",
       seoTitle: "Custom Development | Cyberia Digitals",
       seoDescription:
         "AI chatbots, online ticketing, restaurant systems, stock management, appointments and more. Custom development to streamline and optimize your processes.",
@@ -1001,7 +1017,8 @@ export const services: Service[] = [
     icon: Video,
     es: {
       name: "Producción Multimedia",
-      tagline: "Contenido producido de punta a punta",
+      tagline:
+        "Pensamos, guionamos, diseñamos, filmamos, editamos y publicamos. El formato que necesites con calidad que funciona.",
       seoTitle: "Producción Multimedia | Cyberia Digitals",
       seoDescription:
         "Videos HD, fotografía profesional, diseño gráfico, animación 2D y 3D, impresión 3D, press kits, copywriting y producción de podcast o streaming.",
@@ -1066,7 +1083,8 @@ export const services: Service[] = [
     },
     en: {
       name: "Multimedia Production",
-      tagline: "End-to-end content production",
+      tagline:
+        "We think, script, design, film, edit and publish. The format you need with quality that works.",
       seoTitle: "Multimedia Production | Cyberia Digitals",
       seoDescription:
         "HD videos, professional photography, graphic design, 2D and 3D animation, 3D printing, press kits, copywriting and podcast or streaming production.",
