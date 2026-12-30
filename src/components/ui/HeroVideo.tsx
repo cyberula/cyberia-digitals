@@ -16,7 +16,7 @@ export function HeroVideo() {
   }, []);
 
   return (
-    <div className="absolute inset-0 hidden overflow-hidden md:block" aria-hidden="true">
+    <div className="absolute inset-0 overflow-hidden" aria-hidden="true">
       <div className="absolute inset-0 z-[1] bg-black/70" />
       <video
         ref={videoRef}
