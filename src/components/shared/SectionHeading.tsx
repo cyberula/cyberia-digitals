@@ -15,7 +15,7 @@ export function SectionHeading({
   return (
     <div className={`flex flex-col gap-3 ${alignClass}`}>
       {eyebrow && (
-        <span className="font-roboto-mono text-xs uppercase tracking-widest text-cyberia-offwhite/80">
+        <span className="font-magnetik text-xs uppercase tracking-widest text-cyberia-offwhite/80">
           {eyebrow}
         </span>
       )}

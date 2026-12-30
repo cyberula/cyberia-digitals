@@ -34,7 +34,7 @@ export function LanguageSwitcher({ locale }: { locale: Locale }) {
             lang={l}
             hrefLang={l}
             aria-current={active ? "true" : undefined}
-            className={`px-2.5 py-1 rounded-full font-roboto-mono text-xs transition-colors ${
+            className={`px-2.5 py-1 rounded-full font-magnetik text-xs transition-colors ${
               active
                 ? "bg-cyberia-orange text-black"
                 : "text-cyberia-offwhite/90 hover:text-cyberia-orange"

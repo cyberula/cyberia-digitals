@@ -58,6 +58,7 @@ export default async function ContactPage({
         eyebrow={t.contact.eyebrow}
         title={t.contact.title}
         intro={t.contact.intro}
+        glow
       />
 
       <section className="relative w-full py-14 md:py-20 bg-cyberia-black overflow-hidden">

@@ -123,7 +123,7 @@ export default async function ServiceDetailPage({
       {/* Breadcrumb */}
       <nav aria-label="Breadcrumb" className="w-full border-b border-cyberia-orange/20 bg-black">
         <div className="container mx-auto max-w-5xl px-4 py-3">
-          <ol className="flex flex-wrap items-center gap-1 font-roboto-mono text-xs text-cyberia-offwhite/70">
+          <ol className="flex flex-wrap items-center gap-1 font-magnetik text-xs text-cyberia-offwhite/70">
             <li>
               <Link href={`/${locale}`} className="hover:text-cyberia-orange">
                 {t.nav.home}

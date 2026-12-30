@@ -146,7 +146,7 @@ export default async function HomePage({
                   <p className="mt-2 font-sans text-base text-cyberia-offwhite/80 leading-relaxed">
                     {content.tagline}
                   </p>
-                  <span className="mt-4 inline-flex items-center gap-1 font-roboto-mono text-xs text-cyberia-offwhite/90 group-hover:text-cyberia-orange">
+                  <span className="mt-4 inline-flex items-center gap-1 font-magnetik text-xs text-cyberia-offwhite/90 group-hover:text-cyberia-orange">
                     {t.home.servicesCta}
                     <ArrowRight className="w-3 h-3" />
                   </span>

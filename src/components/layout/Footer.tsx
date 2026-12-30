@@ -74,10 +74,10 @@ export function Footer({ locale, nav, footer, services }: FooterProps) {
         </div>
 
         <div className="mt-10 pt-6 border-t border-cyberia-orange/10 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="font-roboto-mono text-xs text-cyberia-offwhite/70 text-center">
+          <p className="font-magnetik text-xs text-cyberia-offwhite/70 text-center">
             © {new Date().getFullYear()} Cyberia Digitals. {footer.rights}
           </p>
-          <p className="font-roboto-mono text-xs text-cyberia-offwhite/70">
+          <p className="font-magnetik text-xs text-cyberia-offwhite/70">
             strategy · design · growth
           </p>
         </div>

@@ -70,7 +70,7 @@ export function ContactForm({ locale, t, services }: ContactFormProps) {
         <div>
           <label
             htmlFor="name"
-            className="block font-roboto-mono text-xs text-cyberia-offwhite/80 mb-1"
+            className="block font-magnetik text-xs text-cyberia-offwhite/80 mb-1"
           >
             {t.formName}
           </label>
@@ -85,7 +85,7 @@ export function ContactForm({ locale, t, services }: ContactFormProps) {
         <div>
           <label
             htmlFor="email"
-            className="block font-roboto-mono text-xs text-cyberia-offwhite/80 mb-1"
+            className="block font-magnetik text-xs text-cyberia-offwhite/80 mb-1"
           >
             {t.formEmail}
           </label>
@@ -102,7 +102,7 @@ export function ContactForm({ locale, t, services }: ContactFormProps) {
       <div>
         <label
           htmlFor="company"
-          className="block font-roboto-mono text-xs text-cyberia-offwhite/80 mb-1"
+          className="block font-magnetik text-xs text-cyberia-offwhite/80 mb-1"
         >
           {t.formCompany}
         </label>
@@ -117,7 +117,7 @@ export function ContactForm({ locale, t, services }: ContactFormProps) {
       <div>
         <label
           htmlFor="service"
-          className="block font-roboto-mono text-xs text-cyberia-offwhite/80 mb-1"
+          className="block font-magnetik text-xs text-cyberia-offwhite/80 mb-1"
         >
           {t.formService}
         </label>
@@ -138,7 +138,7 @@ export function ContactForm({ locale, t, services }: ContactFormProps) {
       <div>
         <label
           htmlFor="message"
-          className="block font-roboto-mono text-xs text-cyberia-offwhite/80 mb-1"
+          className="block font-magnetik text-xs text-cyberia-offwhite/80 mb-1"
         >
           {t.formMessage}
         </label>

@@ -20,7 +20,10 @@ export function CtaSection({ title, subtitle }: CtaSectionProps) {
         }}
         aria-hidden="true"
       />
-      <div className="relative z-10 container mx-auto max-w-4xl px-4 text-center">
+      <div
+        className="relative z-10 container mx-auto max-w-4xl px-4 text-center"
+        style={{ textShadow: "0 0 28px rgba(0, 0, 0, 0.65), 0 0 60px rgba(0, 0, 0, 0.45)" }}
+      >
         <h2 className="text-2xl sm:text-3xl md:text-4xl font-neuropol text-cyberia-orange mb-4 leading-tight">
           {title}
         </h2>

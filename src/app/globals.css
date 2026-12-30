@@ -55,7 +55,7 @@
   }
   body {
     @apply bg-background text-foreground;
-    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-family: 'Magnetik', ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
     font-size: 17px;
     line-height: 1.7;
   }
@@ -73,17 +73,9 @@
 }
 
 @font-face {
-  font-family: 'Roboto Mono';
-  src: url('/assets/2402326031.ttf') format('truetype');
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Roboto Mono';
-  src: url('/assets/2402326031.ttf') format('truetype');
-  font-weight: 500;
+  font-family: 'Magnetik';
+  src: url('/assets/magnetik-regular.otf') format('opentype');
+  font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
@@ -93,8 +85,8 @@
     font-family: 'Neuropol', sans-serif;
   }
 
-  .font-roboto-mono {
-    font-family: 'Roboto Mono', monospace;
+  .font-magnetik {
+    font-family: 'Magnetik', sans-serif;
   }
 
   .no-scrollbar {

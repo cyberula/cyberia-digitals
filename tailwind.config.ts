@@ -18,6 +18,18 @@ const config = {
       },
     },
     extend: {
+      fontFamily: {
+        sans: [
+          "Magnetik",
+          "ui-sans-serif",
+          "system-ui",
+          "-apple-system",
+          "Segoe UI",
+          "Helvetica",
+          "Arial",
+          "sans-serif",
+        ],
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
