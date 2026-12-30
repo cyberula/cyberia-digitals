@@ -86,12 +86,6 @@ export function Header({ locale, nav, services }: HeaderProps) {
 
           <div className="hidden lg:flex items-center gap-3">
             <LanguageSwitcher locale={locale} />
-            <Link
-              href={`/${locale}/contact`}
-              className="bg-cyberia-orange text-black px-4 py-2 font-neuropol text-sm hover:bg-black hover:text-cyberia-orange border border-transparent hover:border-cyberia-orange transition-colors whitespace-nowrap"
-            >
-              {nav.cta}
-            </Link>
           </div>
 
           {/* Mobile controls */}
@@ -150,13 +144,6 @@ export function Header({ locale, nav, services }: HeaderProps) {
               className="px-3 py-2.5 font-sans text-base text-cyberia-offwhite/90 hover:text-cyberia-orange"
             >
               {nav.contact}
-            </Link>
-            <Link
-              href={`/${locale}/contact`}
-              onClick={() => setMobileOpen(false)}
-              className="mt-3 bg-cyberia-orange text-black px-4 py-2.5 font-neuropol text-sm text-center hover:bg-black hover:text-cyberia-orange border border-transparent hover:border-cyberia-orange transition-colors"
-            >
-              {nav.cta}
             </Link>
           </nav>
         </div>

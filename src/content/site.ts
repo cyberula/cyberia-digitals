@@ -95,7 +95,7 @@ export const site = {
       services: "Servicios",
       about: "Nosotros",
       contact: "Contacto",
-      cta: "Charlemos",
+      cta: "Agendá una consulta",
       allServices: "Todos los servicios",
     },
     footer: {
@@ -114,7 +114,7 @@ export const site = {
       heroSubtitle:
         "Acompañamos a startups ambiciosas a convertir atención en ingresos, construir relaciones de largo plazo y lograr resultados rápidos. Con campañas agresivas y enfocadas en crecimiento, nuestra estrategia compartida supera a cualquier alianza en cada etapa.",
       heroCtaPrimary: "Ver servicios",
-      heroCtaSecondary: "Charlemos",
+      heroCtaSecondary: "Agendá una consulta",
       intro:
         "Diseñamos, desarrollamos y comunicamos para marcas, proyectos y personas que todavía crean en el potencial humano. Somos un equipo chico, sin intermediarios ni vueltas. Todo lo que hacemos está pensado para durar, escalar y ser fácil de mantener.",
       servicesTitle: "Nuestros servicios",
@@ -217,7 +217,7 @@ export const site = {
       seoDescription:
         "Contactá a Cyberia Digitals para el crecimiento de tu startup. Respondemos en menos de 24 horas.",
       title: "Contacto",
-      eyebrow: "Charlemos",
+      eyebrow: "Agendá una consulta",
       intro:
         "Elegí el día y horario que mejor te queden en el calendario y agendá una consulta gratuita con nuestro equipo.",
       formTitle: "Envianos tu consulta",
