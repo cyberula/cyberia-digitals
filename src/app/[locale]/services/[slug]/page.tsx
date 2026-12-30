@@ -160,7 +160,7 @@ export default async function ServiceDetailPage({
             {content.features.map((feature) => (
               <div
                 key={feature.title}
-                className="border border-cyberia-orange/20 bg-black/35 p-6"
+                className="card-glow border border-cyberia-orange/20 bg-black/35 p-6"
               >
                 <div className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-cyberia-orange mt-0.5 shrink-0" />
@@ -189,7 +189,7 @@ export default async function ServiceDetailPage({
             {content.faqs.map((faq) => (
               <details
                 key={faq.q}
-                className="border border-cyberia-orange/20 bg-black/35 group"
+                className="card-glow border border-cyberia-orange/20 bg-black/35 group"
               >
                 <summary className="flex cursor-pointer items-center justify-between px-5 py-4 font-neuropol text-sm md:text-base text-cyberia-orange list-none">
                   {faq.q}

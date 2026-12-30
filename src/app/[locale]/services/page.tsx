@@ -66,7 +66,7 @@ export default async function ServicesPage({
                 <Link
                   key={service.slug}
                   href={`/${locale}/services/${service.slug}`}
-                  className="group border border-cyberia-orange/20 bg-black/35 p-6 md:p-8 hover:border-cyberia-orange transition-colors flex flex-col md:flex-row md:items-center gap-5"
+                  className="card-glow group border border-cyberia-orange/20 bg-black/35 p-6 md:p-8 hover:border-cyberia-orange transition-colors flex flex-col md:flex-row md:items-center gap-5"
                 >
                   <Icon className="w-10 h-10 text-cyberia-orange shrink-0" />
                   <div className="flex-1">

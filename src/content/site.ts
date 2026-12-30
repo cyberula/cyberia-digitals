@@ -162,7 +162,7 @@ export const site = {
           imageAlt: "Un solo servicio, una sola solución",
         },
         {
-          title: "Es inevitable, relajate y gozá",
+          title: "10 años de experiencia: estás en buenas manos",
           description:
             "Trabajamos con métodos testeados y medibles para optimizar los procesos técnicos y operativos. Automatizando lo automatizable y humanizando lo humano, los resultados reales llegan en tiempo récord.",
           image: "/assets/215325880.png",
@@ -316,7 +316,7 @@ export const site = {
           imageAlt: "One service, one solution",
         },
         {
-          title: "It's inevitable, relax and enjoy",
+          title: "10 years of experience: you're in good hands",
           description:
             "We work with tested, measurable methods to optimize technical and operational processes. By automating what can be automated and humanizing what should be human, real results arrive in record time.",
           image: "/assets/215325880.png",

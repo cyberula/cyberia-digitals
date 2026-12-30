@@ -63,7 +63,12 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} className="dark">
       <body className="antialiased">
-        <Header locale={locale} nav={t.nav} services={serviceNav} />
+        <Header
+          locale={locale}
+          nav={t.nav}
+          services={serviceNav}
+          eyebrow={t.home.heroEyebrow}
+        />
         <main className="flex min-h-screen flex-col overflow-x-hidden">
           {children}
         </main>

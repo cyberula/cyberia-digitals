@@ -5,9 +5,10 @@ import type { Locale } from "@/lib/i18n";
 type LogoProps = {
   locale: Locale;
   className?: string;
+  imgClassName?: string;
 };
 
-export function Logo({ locale, className }: LogoProps) {
+export function Logo({ locale, className, imgClassName }: LogoProps) {
   return (
     <Link
       href={`/${locale}`}
@@ -20,7 +21,7 @@ export function Logo({ locale, className }: LogoProps) {
         width={240}
         height={60}
         priority
-        className="w-40 h-auto sm:w-56 hover:opacity-90 transition-opacity"
+        className={`${imgClassName ?? "w-40 sm:w-56"} h-auto hover:opacity-90 transition-opacity`}
       />
     </Link>
   );

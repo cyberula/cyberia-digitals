@@ -144,19 +144,19 @@ export const services: Service[] = [
     slug: "seo-growth-marketing",
     icon: Search,
     es: {
-      name: "SEO & Growth Marketing",
+      name: "SEO y GEO",
       tagline:
-        "Estrategias de SEO claras y medibles. Combinamos técnica, contenido y analítica para llegar a quien importa.",
-      seoTitle: "SEO y Growth Marketing para Startups | Cyberia Digitals",
+        "Posicionamiento en buscadores y en motores de IA. Combinamos técnica, contenido y analítica para que te encuentren.",
+      seoTitle: "SEO y GEO para Startups | Cyberia Digitals",
       seoDescription:
-        "Posicionamiento en buscadores, adquisición paga y optimización de conversión para startups. Atraé, convertí y crecé.",
+        "Posicionamiento en buscadores y en motores generativos de IA (GEO), contenido y analítica para startups. Aparecé donde te buscan y donde te preguntan.",
       intro:
-        "Aumentamos tu visibilidad orgánica y de pago para que tu proyecto llegue a las personas correctas. Combinamos SEO técnico, contenido, publicidad y analítica en una estrategia medible orientada a resultados.",
+        "Trabajamos tu visibilidad en buscadores y en motores generativos de IA (ChatGPT, Gemini, Perplexity y otros) para que tu proyecto aparezca donde te buscan y donde te preguntan. Combinamos SEO técnico, contenido, GEO y analítica en una estrategia medible orientada a resultados.",
       features: [
         {
           title: "SEO técnico",
           description:
-            "Auditoría y corrección de rendimiento, indexación, arquitectura y datos estructurados para que los buscadores te lean perfecto.",
+            "Auditoría y corrección de rendimiento, indexación, arquitectura y datos estructurados para que buscadores y motores de IA te lean perfecto.",
         },
         {
           title: "SEO de contenido",
@@ -164,14 +164,14 @@ export const services: Service[] = [
             "Estrategia de palabras clave, contenido optimizado y autoridad temática para posicionar términos valiosos de tu nicho.",
         },
         {
+          title: "GEO (visibilidad en IA)",
+          description:
+            "Optimización para aparecer en respuestas de ChatGPT, Gemini, Perplexity y AI Overviews: entidades, citas, datos estructurados y contenido citable.",
+        },
+        {
           title: "Link building y PR digital",
           description:
             "Enlaces de calidad y menciones en medios relevantes para fortalecer tu autoridad de dominio.",
-        },
-        {
-          title: "Publicidad paga",
-          description:
-            "Campañas en Google, Meta y redes nativas con presupuestos eficientes y creatividades orientadas a conversión.",
         },
         {
           title: "Analítica y CRO",
@@ -186,8 +186,12 @@ export const services: Service[] = [
       ],
       faqs: [
         {
-          q: "¿En cuánto tiempo se ven resultados SEO?",
-          a: "El SEO es un juego de mediano plazo: los primeros avances suelen verse entre 2 y 4 meses, con crecimiento sostenido a partir de los 6.",
+          q: "¿En cuánto tiempo se ven resultados SEO y GEO?",
+          a: "El SEO es un juego de mediano plazo: los primeros avances suelen verse entre 2 y 4 meses, con crecimiento sostenido a partir de los 6. En GEO, la inclusión en respuestas de IA puede empezar antes, pero se consolida con contenido y autoridad.",
+        },
+        {
+          q: "¿Qué es GEO y cómo lo trabajan?",
+          a: "GEO (Generative Engine Optimization) es la optimización para aparecer en respuestas generadas por IA. Lo abordamos con contenido claro y citable, datos estructurados, entidades, menciones de marca y una base técnica sólida.",
         },
         {
           q: "¿Con qué tipo de proyectos trabajan?",
@@ -197,26 +201,22 @@ export const services: Service[] = [
           q: "¿Cómo miden los resultados?",
           a: "Con paneles de analítica, reportes periódicos y KPIs claros acordados contigo desde el inicio.",
         },
-        {
-          q: "¿Hacen publicidad paga además de SEO?",
-          a: "Sí, gestionamos campañas de pago y las combinamos con SEO para una estrategia de crecimiento integral.",
-        },
       ],
     },
     en: {
-      name: "SEO & Growth Marketing",
+      name: "SEO & GEO",
       tagline:
-        "Clear, measurable SEO strategies. We combine technical SEO, content and analytics so the right people find you.",
-      seoTitle: "SEO & Growth Marketing for Startups | Cyberia Digitals",
+        "Ranking in search engines and AI answer engines. We combine technical SEO, content and analytics so people find you.",
+      seoTitle: "SEO & GEO for Startups | Cyberia Digitals",
       seoDescription:
-        "Search visibility, paid acquisition and conversion optimization for startups. Attract, convert and grow.",
+        "Search engine and generative AI (GEO) visibility, content and analytics for startups. Show up where people search and where they ask.",
       intro:
-        "We grow your organic and paid visibility so your project reaches the right people. We combine technical SEO, content, advertising and analytics into a measurable, results-driven strategy.",
+        "We work on your visibility in search engines and generative AI engines (ChatGPT, Gemini, Perplexity and others) so your project shows up where people search and where they ask. We combine technical SEO, content, GEO and analytics into a measurable, results-driven strategy.",
       features: [
         {
           title: "Technical SEO",
           description:
-            "Audit and fix performance, indexing, architecture and structured data so search engines read you perfectly.",
+            "Audit and fix performance, indexing, architecture and structured data so search engines and AI engines read you perfectly.",
         },
         {
           title: "Content SEO",
@@ -224,14 +224,14 @@ export const services: Service[] = [
             "Keyword strategy, optimized content and topical authority to rank for valuable terms in your niche.",
         },
         {
+          title: "GEO (AI visibility)",
+          description:
+            "Optimization to appear in ChatGPT, Gemini, Perplexity and AI Overviews answers: entities, citations, structured data and citable content.",
+        },
+        {
           title: "Link building & digital PR",
           description:
             "Quality links and mentions in relevant media to strengthen your domain authority.",
-        },
-        {
-          title: "Paid advertising",
-          description:
-            "Google, Meta and native campaigns with efficient budgets and conversion-focused creatives.",
         },
         {
           title: "Analytics & CRO",
@@ -246,8 +246,12 @@ export const services: Service[] = [
       ],
       faqs: [
         {
-          q: "How long until I see SEO results?",
-          a: "SEO is a mid-term game: first gains usually appear within 2 to 4 months, with sustained growth from month 6 onward.",
+          q: "How long until I see SEO and GEO results?",
+          a: "SEO is a mid-term game: first gains usually appear within 2 to 4 months, with sustained growth from month 6 onward. With GEO, inclusion in AI answers can start sooner, but consolidates with content and authority.",
+        },
+        {
+          q: "What is GEO and how do you work on it?",
+          a: "GEO (Generative Engine Optimization) is optimizing to appear in AI-generated answers. We approach it with clear, citable content, structured data, entities, brand mentions and a solid technical foundation.",
         },
         {
           q: "What kind of projects do you work with?",
@@ -256,10 +260,6 @@ export const services: Service[] = [
         {
           q: "How do you measure results?",
           a: "With analytics dashboards, periodic reports and clear KPIs agreed with you from the start.",
-        },
-        {
-          q: "Do you run paid ads in addition to SEO?",
-          a: "Yes, we manage paid campaigns and combine them with SEO for a holistic growth strategy.",
         },
       ],
     },

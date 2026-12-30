@@ -12,9 +12,10 @@ type HeaderProps = {
   locale: Locale;
   nav: SiteStrings["nav"];
   services: { slug: string; name: string }[];
+  eyebrow: string;
 };
 
-export function Header({ locale, nav, services }: HeaderProps) {
+export function Header({ locale, nav, services, eyebrow }: HeaderProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
 
@@ -29,7 +30,12 @@ export function Header({ locale, nav, services }: HeaderProps) {
     <header className="sticky top-0 z-50 w-full border-b border-cyberia-orange/20 bg-black/85 backdrop-blur">
       <div className="container mx-auto max-w-6xl">
         <div className="flex items-center justify-between h-16 md:h-20">
-          <Logo locale={locale} />
+          <div className="flex flex-col items-start gap-0.5">
+            <Logo locale={locale} imgClassName="w-40 sm:w-[17rem]" />
+            <span className="hidden sm:block font-magnetik text-[10px] uppercase tracking-widest text-cyberia-orange leading-tight">
+              {eyebrow}
+            </span>
+          </div>
 
           {/* Desktop nav */}
           <nav aria-label="Principal" className="hidden lg:flex items-center gap-1">

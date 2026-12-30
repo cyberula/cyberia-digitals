@@ -7,7 +7,9 @@ import { getSite, CONTACT } from "@/content/site";
 import { services } from "@/content/services";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 import { CtaSection } from "@/components/shared/CtaSection";
+import { Logo } from "@/components/ui/Logo";
 import { HeroVideo } from "@/components/ui/HeroVideo";
+import { ValuePropsCarousel } from "@/components/shared/ValuePropsCarousel";
 import { ClientsSection } from "@/components/shared/ClientsSection";
 import { JsonLd } from "@/components/JsonLd";
 
@@ -68,20 +70,28 @@ export default async function HomePage({
       <JsonLd data={websiteJsonLd} />
 
       {/* Hero */}
-      <section className="relative flex aspect-[4/3] w-full flex-col overflow-hidden md:aspect-auto md:min-h-[80vh]">
+      <section className="relative flex min-h-[620px] w-full flex-col overflow-hidden md:min-h-[80vh]">
         <HeroVideo />
-        <div className="relative z-10 flex flex-1 items-end justify-center px-4 pb-6 md:pb-10">
+        <div className="absolute inset-x-0 top-4 z-10 flex justify-center sm:hidden">
+          <span className="font-magnetik text-xs uppercase tracking-widest text-cyberia-orange">
+            {t.home.heroEyebrow}
+          </span>
+        </div>
+        <div className="relative z-10 flex flex-1 flex-col items-center justify-between gap-6 px-4 pb-6 pt-8 md:pb-10 md:pt-12">
+          <div className="flex w-full flex-1 translate-y-2 items-center justify-center sm:translate-y-0">
+            <ValuePropsCarousel items={t.home.valueProps} locale={locale} />
+          </div>
           <div className="flex flex-row flex-wrap justify-center gap-3 sm:gap-4">
             <Link
               href={`/${locale}/services`}
-              className="bg-transparent text-cyberia-orange px-6 py-3 font-neuropol text-sm md:text-base inline-flex items-center gap-2 border border-cyberia-orange/20 hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black transition-colors"
+              className="bg-black/55 backdrop-blur-sm text-cyberia-orange px-6 py-3 font-neuropol text-sm md:text-base inline-flex items-center gap-2 border border-cyberia-orange/20 hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black transition-colors"
             >
               {t.home.heroCtaPrimary}
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
               href={`/${locale}/contact`}
-              className="bg-transparent text-cyberia-orange px-6 py-3 font-neuropol text-sm md:text-base inline-flex items-center gap-2 border border-cyberia-orange/20 hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black transition-colors"
+              className="bg-black/55 backdrop-blur-sm text-cyberia-orange px-6 py-3 font-neuropol text-sm md:text-base inline-flex items-center gap-2 border border-cyberia-orange/20 hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black transition-colors"
             >
               {t.home.heroCtaSecondary}
             </Link>
@@ -121,6 +131,9 @@ export default async function HomePage({
             <p className="font-sans text-base md:text-lg text-cyberia-offwhite/90 leading-relaxed text-center">
               {t.home.intro}
             </p>
+            <div className="mt-5 flex justify-end">
+              <Logo locale={locale} imgClassName="w-32 sm:w-40" />
+            </div>
           </div>
         </div>
       </section>
@@ -137,7 +150,7 @@ export default async function HomePage({
                 <Link
                   key={service.slug}
                   href={`/${locale}/services/${service.slug}`}
-                  className="group border border-cyberia-orange/20 bg-black/35 p-6 hover:border-cyberia-orange transition-colors"
+                  className="card-glow group border border-cyberia-orange/20 bg-black/35 p-6 hover:border-cyberia-orange transition-colors"
                 >
                   <Icon className="w-8 h-8 text-cyberia-orange mb-4" />
                   <h3 className="font-neuropol text-lg text-cyberia-orange group-hover:text-white transition-colors">
@@ -167,7 +180,7 @@ export default async function HomePage({
                 {t.home.howParagraphs.map((paragraph) => (
                   <li
                     key={paragraph}
-                    className="flex items-start gap-3 border border-cyberia-orange/20 bg-black/35 p-4 md:p-5"
+                    className="card-glow flex items-start gap-3 border border-cyberia-orange/20 bg-black/35 p-4 md:p-5"
                   >
                     <span className="text-cyberia-orange leading-none mt-0.5" aria-hidden="true">
                       ›
@@ -186,7 +199,7 @@ export default async function HomePage({
                 {t.home.whoItems.map((item) => (
                   <li
                     key={item}
-                    className="flex items-start gap-3 border border-cyberia-orange/20 bg-black/35 p-4 md:p-5"
+                    className="card-glow flex items-start gap-3 border border-cyberia-orange/20 bg-black/35 p-4 md:p-5"
                   >
                     <span className="text-cyberia-orange leading-none mt-0.5" aria-hidden="true">
                       ›

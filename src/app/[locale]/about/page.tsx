@@ -69,7 +69,7 @@ export default async function AboutPage({
       {/* Mission / Vision */}
       <section className="w-full py-14 md:py-20 bg-gradient-to-b from-cyberia-black to-black">
         <div className="container mx-auto max-w-5xl px-4 grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="border border-cyberia-orange/20 bg-black/35 p-8">
+          <div className="card-glow border border-cyberia-orange/20 bg-black/35 p-8">
             <h2 className="font-neuropol text-2xl text-cyberia-orange mb-4">
               {t.about.missionTitle}
             </h2>
@@ -77,7 +77,7 @@ export default async function AboutPage({
               {t.about.mission}
             </p>
           </div>
-          <div className="border border-cyberia-orange/20 bg-black/35 p-8">
+          <div className="card-glow border border-cyberia-orange/20 bg-black/35 p-8">
             <h2 className="font-neuropol text-2xl text-cyberia-orange mb-4">
               {t.about.visionTitle}
             </h2>
