@@ -93,11 +93,35 @@ export default async function HomePage({
       <ClientsSection />
 
       {/* Intro */}
-      <section className="w-full bg-black py-10 md:py-14">
-        <div className="container mx-auto max-w-3xl px-4">
-          <p className="font-sans text-base md:text-lg text-cyberia-offwhite/90 leading-relaxed text-center">
-            {t.home.intro}
-          </p>
+      <section className="relative w-full overflow-hidden bg-black py-10 md:py-16">
+        <div
+          className="pointer-events-none absolute inset-0 flex items-center justify-center"
+          aria-hidden="true"
+        >
+          <div className="h-40 w-[36rem] max-w-full rounded-full bg-cyberia-orange/10 blur-3xl" />
+        </div>
+        <div className="container relative mx-auto max-w-4xl px-4">
+          <div className="relative border border-cyberia-orange/20 bg-black/35 px-6 py-8 md:px-12 md:py-12">
+            <span
+              className="absolute left-0 top-0 h-6 w-6 border-l-2 border-t-2 border-cyberia-orange"
+              aria-hidden="true"
+            />
+            <span
+              className="absolute right-0 top-0 h-6 w-6 border-r-2 border-t-2 border-cyberia-orange"
+              aria-hidden="true"
+            />
+            <span
+              className="absolute bottom-0 left-0 h-6 w-6 border-b-2 border-l-2 border-cyberia-orange"
+              aria-hidden="true"
+            />
+            <span
+              className="absolute bottom-0 right-0 h-6 w-6 border-b-2 border-r-2 border-cyberia-orange"
+              aria-hidden="true"
+            />
+            <p className="font-sans text-base md:text-lg text-cyberia-offwhite/90 leading-relaxed text-center">
+              {t.home.intro}
+            </p>
+          </div>
         </div>
       </section>
 
