@@ -150,21 +150,21 @@ export const site = {
         {
           title: "Todos tus servicios digitales, un equipo",
           description:
-            "Decile basta al teléfono descompuesto entre freelancers, productoras, diseñadores, desarrolladores y publicistas. Nuestro equipo colabora en conjunto en todos los aspectos de tu proyecto para darte una solución final.",
+            "Decile adiós al teléfono descompuesto entre freelancers, productoras, diseñadores, desarrolladores y publicistas. Nuestro equipo trabaja de forma integrada en cada etapa de tu proyecto para darte una solución completa.",
           image: "/assets/2324792894.png",
           imageAlt: "Todos tus servicios digitales, un equipo",
         },
         {
-          title: "Soporte, por cualquier cosa, cualquier día",
+          title: "Soporte humano, cuando lo necesitás",
           description:
-            "Olvidate de idas y vueltas con mil e-mails o chatbots AI por cada pequeño bache con cada uno de tus servicios digitales y técnicos. A cada uno de nuestros clientes se le asigna un único asesor, de carne y hueso, on-call.",
+            "Olvidate de idas y vueltas con e-mails o chatbots por cada pequeño problema. Cada cliente cuenta con un asesor dedicado, de carne y hueso, disponible cuando lo necesita.",
           image: "/assets/4088045676.png",
-          imageAlt: "Soporte técnico on-call",
+          imageAlt: "Asesor dedicado disponible cuando lo necesitás",
         },
         {
           title: "10 años de experiencia",
           description:
-            "Trabajamos con métodos testeados y medibles para optimizar los procesos de creación y difusión. Automatizando lo automatizable y humanizando lo humano, los resultados reales llegan en tiempo récord.",
+            "Usamos métodos probados y medibles para optimizar la creación y difusión de contenidos. Automatizamos lo que se puede automatizar y ponemos lo humano donde importa: los resultados reales llegan en tiempo récord.",
           image: "/assets/215325880.png",
           imageAlt: "Resultados que llegan en tiempo récord",
         },
@@ -304,21 +304,21 @@ export const site = {
         {
           title: "All your digital services, one team",
           description:
-            "Stop the broken telephone between freelancers, producers, designers, developers and advertisers. Our team collaborates on every aspect of your project to deliver one final solution.",
+            "Say goodbye to the broken telephone between freelancers, producers, designers, developers and advertisers. Our team works as one across every stage of your project to deliver one complete solution.",
           image: "/assets/2324792894.png",
           imageAlt: "All your digital services, one team",
         },
         {
-          title: "Support, for anything, any day",
+          title: "Human support, whenever you need it",
           description:
-            "Forget back-and-forth with a thousand emails or AI chatbots for every little bump across your digital and technical services. Each client gets a single, human, on-call advisor.",
+            "Forget back-and-forth emails or chatbots for every small problem. Every client gets a dedicated, human advisor who's there when you need them.",
           image: "/assets/4088045676.png",
-          imageAlt: "On-call technical support",
+          imageAlt: "Dedicated advisor available whenever you need it",
         },
         {
           title: "10 years of experience",
           description:
-            "We work with tested, measurable methods to optimize the creation and distribution processes. By automating what can be automated and humanizing what should be human, real results arrive in record time.",
+            "We use proven, measurable methods to optimize content creation and distribution. We automate what can be automated and keep humans where they matter — real results arrive in record time.",
           image: "/assets/215325880.png",
           imageAlt: "Results that arrive in record time",
         },
