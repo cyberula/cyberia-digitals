@@ -19,7 +19,7 @@ export function SectionHeading({
           {eyebrow}
         </span>
       )}
-      <h2 className="text-2xl sm:text-3xl md:text-4xl font-neuropol text-cyberia-orange leading-tight">
+      <h2 className="text-2xl sm:text-3xl md:text-4xl font-neuropol text-cyberia-orange leading-tight whitespace-pre-line">
         {title}
       </h2>
       {subtitle && (

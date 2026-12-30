@@ -88,30 +88,6 @@ export default async function AboutPage({
         </div>
       </section>
 
-      {/* Values */}
-      <section className="w-full py-14 md:py-20 bg-black">
-        <div className="container mx-auto max-w-5xl px-4">
-          <h2 className="font-neuropol text-2xl md:text-3xl text-cyberia-orange text-center mb-10">
-            {t.about.valuesTitle}
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-            {t.about.values.map((value) => (
-              <div
-                key={value.title}
-                className="border border-cyberia-orange/20 bg-black/35 p-6"
-              >
-                <h3 className="font-neuropol text-lg text-cyberia-orange">
-                  {value.title}
-                </h3>
-                <p className="mt-2 font-sans text-base text-cyberia-offwhite/80 leading-relaxed">
-                  {value.description}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <CtaSection
         locale={locale}
         title={t.home.ctaTitle}

@@ -114,7 +114,7 @@ export const site = {
       heroSubtitle:
         "Acompañamos a startups ambiciosas a convertir atención en ingresos, construir relaciones de largo plazo y lograr resultados rápidos. Con campañas agresivas y enfocadas en crecimiento, nuestra estrategia compartida supera a cualquier alianza en cada etapa.",
       heroCtaPrimary: "Ver servicios",
-      heroCtaSecondary: "Hablemos",
+      heroCtaSecondary: "Charlemos",
       intro:
         "Diseñamos, desarrollamos y comunicamos para marcas, proyectos y personas que todavía crean en el potencial humano. Somos un equipo chico, sin intermediarios ni vueltas. Todo lo que hacemos está pensado para durar, escalar y ser fácil de mantener.",
       servicesTitle: "Nuestros servicios",
@@ -169,10 +169,12 @@ export const site = {
           imageAlt: "Resultados que llegan en tiempo récord",
         },
       ],
-      howTitle: "Cómo Trabajamos",
+      howTitle: "Cómo\nTrabajamos",
       howParagraphs: [
-        "Desde el primer día integramos diseño, contenido y desarrollo en un mismo flujo. Las entregas son modulares y los plazos, concretos. La comunicación es directa y asincrónica, para avanzar sin fricción.",
-        "Todo el ecosistema digital vive bajo el mismo techo. No dependemos de factores externos para ningún paso. Así, el mantenimiento y el crecimiento son simples y transparentes.",
+        "Desde el primer día integramos diseño, contenido y desarrollo en un mismo flujo.",
+        "Las entregas son modulares y los plazos, concretos.",
+        "La comunicación es directa y asincrónica, para avanzar sin fricción.",
+        "Todo el ecosistema digital vive bajo el mismo techo. No dependemos de factores externos para ningún paso.",
       ],
       whoTitle: "Con Quién Trabajamos",
       whoItems: [
@@ -189,25 +191,25 @@ export const site = {
     about: {
       seoTitle: "Nosotros | Cyberia Digitals - Servicios Digitales y Productora Multimedia",
       seoDescription:
-        "Conocé a Cyberia Digitals, la agencia de marketing de crecimiento orgánico para startups ambiciosas. Nuestra misión, visión y valores.",
+        "Conocé a Cyberia Digitals: un estudio de servicios digitales y producción multimedia que integra estrategia, diseño, desarrollo y contenido en un solo equipo.",
       title: "Sobre nosotros",
       eyebrow: "Quiénes somos",
       intro: [
-        "Cyberia Digitals es una agencia de marketing de crecimiento orgánico para startups ambiciosas. Unimos marca, contenido, web y crecimiento en un solo equipo para que construyas productos sólidos, audiencias leales y un negocio que crece.",
-        "Creemos que el marketing no tiene por qué ser frío ni distante. Trabajamos con método, transparencia y un trato humano directo, para que cada proyecto avance rápido y sin dolores de cabeza.",
+        "Cyberia Digitals nació de una idea simple: que un proyecto pueda tener todo su universo digital resuelto en un mismo lugar. Somos un estudio independiente que reúne estrategia, diseño, desarrollo, contenido y producción multimedia sin sumar intermediarios ni capas innecesarias.",
+        "Trabajamos con marcas, emprendedores y organizaciones que necesitan avanzar con criterio y velocidad. Nuestra forma de trabajo es cercana y directa: pocas reuniones, decisiones claras y entregas concretas que se ven en el producto final. Hoy acompañamos proyectos en desarrollo web, branding modular, SEO, content marketing, redes, publicidad, ofimática y domótica, desarrollo a medida y producción audiovisual.",
       ],
       missionTitle: "Misión",
       mission:
-        "Ayudar a las startups a construir marcas que se recuerdan, contenido que gusta y webs que convierten.",
+        "Impulsar proyectos que quieren crecer con una base digital sólida, combinando oficio técnico, criterio estético y comunicación honesta para que cada etapa sume.",
       visionTitle: "Visión",
       vision:
-        "Ser el socio de marketing de referencia para las startups, impulsando su crecimiento con experiencias de calidad y resultados claros.",
+        "Convertirnos en el estudio de referencia para quienes buscan resolver su ecosistema digital con un solo interlocutor, sin perder calidad ni identidad.",
       valuesTitle: "Nuestros valores",
       values: [
-        { title: "Transparencia", description: "Comunicación clara, precios honestos y avances visibles." },
-        { title: "Rigor", description: "Método y calidad en cada entregable, sin atajos." },
-        { title: "Agilidad", description: "Nos movemos al ritmo de un mercado que no espera." },
-        { title: "Cercanía", description: "Trato humano y directo, con un asesor dedicado." },
+        { title: "Criterio propio", description: "Cada decisión de diseño y desarrollo responde a un objetivo concreto, no a una moda ni a una plantilla." },
+        { title: "Trabajo integrado", description: "Estrategia, estética y tecnología se piensan juntas; así se evitan piezas sueltas y retrabajos." },
+        { title: "Comunicación honesta", description: "Decimos lo que se puede, cuándo se entrega y qué esperar. Sin tecnicismos innecesarios ni promesas vacías." },
+        { title: "Mirada a largo plazo", description: "Construimos sitios, marcas y sistemas que se pueden mantener y hacer crecer sin volver a empezar." },
       ],
     },
     contact: {
@@ -215,7 +217,7 @@ export const site = {
       seoDescription:
         "Contactá a Cyberia Digitals para el crecimiento de tu startup. Respondemos en menos de 24 horas.",
       title: "Contacto",
-      eyebrow: "Hablemos",
+      eyebrow: "Charlemos",
       intro:
         "Elegí el día y horario que mejor te queden en el calendario y agendá una consulta gratuita con nuestro equipo.",
       formTitle: "Envianos tu consulta",
@@ -321,10 +323,12 @@ export const site = {
           imageAlt: "Results that arrive in record time",
         },
       ],
-      howTitle: "How We Work",
+      howTitle: "How We\nWork",
       howParagraphs: [
-        "From day one we integrate design, content and development into a single flow. Deliverables are modular and deadlines are concrete. Communication is direct and asynchronous, to move forward without friction.",
-        "The whole digital ecosystem lives under one roof. We don't depend on external factors at any step. That keeps maintenance and growth simple and transparent.",
+        "From day one we integrate design, content and development into a single flow.",
+        "Deliverables are modular and deadlines are concrete.",
+        "Communication is direct and asynchronous, to move forward without friction.",
+        "The whole digital ecosystem lives under one roof. We don't depend on external factors at any step.",
       ],
       whoTitle: "Who We Work With",
       whoItems: [
@@ -341,25 +345,25 @@ export const site = {
     about: {
       seoTitle: "About | Cyberia Digitals - Digital Services & Multimedia Production",
       seoDescription:
-        "Meet Cyberia Digitals, the organic growth marketing agency for ambitious startups. Our mission, vision and values.",
+        "Meet Cyberia Digitals: a digital services and multimedia production studio bringing strategy, design, development and content together under one team.",
       title: "About us",
       eyebrow: "Who we are",
       intro: [
-        "Cyberia Digitals is an organic growth marketing agency for ambitious startups. We bring brand, content, web and growth together in one team so you build solid products, loyal audiences and a business that grows.",
-        "We believe marketing doesn't have to be cold or distant. We work with method, transparency and a direct human touch, so every project moves fast and without headaches.",
+        "Cyberia Digitals was born from a simple idea: a project should be able to solve its entire digital universe in one place. We're an independent studio bringing strategy, design, development, content and multimedia production together, with no unnecessary middlemen or layers.",
+        "We work with brands, entrepreneurs and organizations that need to move forward with judgment and speed. Our process is close and direct: few meetings, clear decisions and concrete deliverables you can see in the final product. Today we support projects across web development, modular branding, SEO, content marketing, social media, advertising, office IT and home automation, custom development and audiovisual production.",
       ],
       missionTitle: "Mission",
       mission:
-        "Help startups build brands people remember, content people love, and websites that convert.",
+        "To help projects that want to grow on a solid digital foundation, combining technical craft, aesthetic judgment and honest communication so every stage adds up.",
       visionTitle: "Vision",
       vision:
-        "Become the go-to marketing partner for startups, driving growth with quality experiences and clear results.",
+        "To become the go-to studio for those who want to solve their digital ecosystem with a single partner, without sacrificing quality or identity.",
       valuesTitle: "Our values",
       values: [
-        { title: "Transparency", description: "Clear communication, honest pricing and visible progress." },
-        { title: "Rigor", description: "Method and quality in every deliverable, no shortcuts." },
-        { title: "Agility", description: "We move at the pace of a market that doesn't wait." },
-        { title: "Closeness", description: "Human, direct treatment with a dedicated advisor." },
+        { title: "Own judgment", description: "Every design and development decision responds to a concrete goal, not a trend or a template." },
+        { title: "Integrated work", description: "Strategy, aesthetics and technology are thought through together, avoiding loose pieces and rework." },
+        { title: "Honest communication", description: "We say what's possible, when it will be delivered and what to expect. No unnecessary jargon or empty promises." },
+        { title: "Long-term view", description: "We build websites, brands and systems that can be maintained and grown without starting over." },
       ],
     },
     contact: {

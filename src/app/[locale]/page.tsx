@@ -70,7 +70,23 @@ export default async function HomePage({
       {/* Hero */}
       <section className="relative flex aspect-[4/3] w-full flex-col overflow-hidden md:aspect-auto md:min-h-[80vh]">
         <HeroVideo />
-        <div className="flex-1" />
+        <div className="relative z-10 flex flex-1 items-end justify-center px-4 pb-6 md:pb-10">
+          <div className="flex flex-row flex-wrap justify-center gap-3 sm:gap-4">
+            <Link
+              href={`/${locale}/services`}
+              className="bg-transparent text-cyberia-orange px-6 py-3 font-neuropol text-sm md:text-base inline-flex items-center gap-2 border border-cyberia-orange/20 hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black transition-colors"
+            >
+              {t.home.heroCtaPrimary}
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link
+              href={`/${locale}/contact`}
+              className="bg-transparent text-cyberia-orange px-6 py-3 font-neuropol text-sm md:text-base inline-flex items-center gap-2 border border-cyberia-orange/20 hover:border-cyberia-orange hover:bg-cyberia-orange hover:text-black transition-colors"
+            >
+              {t.home.heroCtaSecondary}
+            </Link>
+          </div>
+        </div>
       </section>
 
       {/* Clients logo roll */}
@@ -117,42 +133,48 @@ export default async function HomePage({
         </div>
       </section>
 
-      {/* How we work */}
+      {/* How we work & who we work with */}
       <section className="w-full py-14 md:py-20 bg-cyberia-black">
-        <div className="container mx-auto max-w-4xl px-4">
-          <SectionHeading title={t.home.howTitle} />
-          <div className="mt-6 space-y-4 md:mt-8">
-            {t.home.howParagraphs.map((paragraph) => (
-              <p
-                key={paragraph}
-                className="font-sans text-base md:text-lg text-cyberia-offwhite/90 leading-relaxed text-center"
-              >
-                {paragraph}
-              </p>
-            ))}
-          </div>
-        </div>
-      </section>
+        <div className="container mx-auto max-w-6xl px-4">
+          <div className="grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-12">
+            <div>
+              <SectionHeading title={t.home.howTitle} />
+              <ul className="mt-6 grid grid-cols-1 gap-3 md:mt-8">
+                {t.home.howParagraphs.map((paragraph) => (
+                  <li
+                    key={paragraph}
+                    className="flex items-start gap-3 border border-cyberia-orange/20 bg-black/35 p-4 md:p-5"
+                  >
+                    <span className="text-cyberia-orange leading-none mt-0.5" aria-hidden="true">
+                      ›
+                    </span>
+                    <span className="font-sans text-base text-cyberia-offwhite/90 leading-relaxed">
+                      {paragraph}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
 
-      {/* Who we work with */}
-      <section className="w-full py-14 md:py-20 bg-cyberia-black">
-        <div className="container mx-auto max-w-4xl px-4">
-          <SectionHeading title={t.home.whoTitle} />
-          <ul className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 md:mt-8">
-            {t.home.whoItems.map((item) => (
-              <li
-                key={item}
-                className="flex items-start gap-3 border border-cyberia-orange/20 bg-black/35 p-4 md:p-5"
-              >
-                <span className="text-cyberia-orange leading-none mt-0.5" aria-hidden="true">
-                  ›
-                </span>
-                <span className="font-sans text-base text-cyberia-offwhite/90 leading-relaxed">
-                  {item}
-                </span>
-              </li>
-            ))}
-          </ul>
+            <div>
+              <SectionHeading title={t.home.whoTitle} />
+              <ul className="mt-6 grid grid-cols-1 gap-3 md:mt-8">
+                {t.home.whoItems.map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-start gap-3 border border-cyberia-orange/20 bg-black/35 p-4 md:p-5"
+                  >
+                    <span className="text-cyberia-orange leading-none mt-0.5" aria-hidden="true">
+                      ›
+                    </span>
+                    <span className="font-sans text-base text-cyberia-offwhite/90 leading-relaxed">
+                      {item}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
         </div>
       </section>
 
